@@ -1,0 +1,256 @@
+/* =========================
+   CONFIG GERAL
+========================= */
+
+body{
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+
+    min-height: 100vh;
+}
+
+/* =========================
+   TOPO
+========================= */
+
+.topo{
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.topo img{
+    width: 220px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   BOTÃO VOLTAR
+========================= */
+
+.topo a{
+    text-decoration: none;
+
+    background: #2563eb;
+
+    color: white;
+
+    padding: 10px 18px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.topo a:hover{
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+/* =========================
+   CENTRALIZA FORM
+========================= */
+
+.box{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-top: -40px;
+
+    padding-bottom: 40px;
+}
+
+/* =========================
+   FORMULÁRIO
+========================= */
+
+fieldset{
+    border: none;
+
+    background: white;
+
+    width: 550px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   TITULO
+========================= */
+
+legend{
+    font-size: 32px;
+
+    font-weight: bold;
+
+    color: #1e293b;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.inputBox{
+    margin-bottom: 22px;
+}
+
+.inputUser{
+    width: 100%;
+
+    padding: 14px;
+
+    border: 2px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+
+    box-sizing: border-box;
+}
+
+/* EFEITO INPUT */
+
+.inputUser:focus{
+    border-color: #2563eb;
+
+    box-shadow: 0px 0px 8px rgba(37,99,235,0.3);
+}
+
+/* LABEL */
+
+.labelInput{
+    display: block;
+
+    margin-top: 8px;
+
+    margin-left: 3px;
+
+    color: #475569;
+
+    font-weight: bold;
+
+    font-size: 15px;
+}
+
+/* =========================
+   GENERO
+========================= */
+
+.generoBox{
+    margin-top: 25px;
+
+    margin-bottom: 25px;
+}
+
+.generoBox p{
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #1e293b;
+}
+
+.generoBox label{
+    margin-left: 5px;
+
+    font-size: 15px;
+
+    color: #334155;
+}
+
+.generoBox input{
+    margin-top: 10px;
+}
+
+/* =========================
+   DATA
+========================= */
+
+.dataBox{
+    margin-bottom: 25px;
+}
+
+.dataBox label{
+    color: #1e293b;
+
+    font-size: 16px;
+}
+
+input[type="date"]{
+    padding: 12px;
+
+    border-radius: 10px;
+
+    border: 2px solid #cbd5e1;
+
+    font-size: 15px;
+
+    margin-top: 10px;
+}
+
+/* =========================
+   BOTÃO ENVIAR
+========================= */
+
+#submit{
+    width: 100%;
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 15px;
+}
+
+#submit:hover{
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
